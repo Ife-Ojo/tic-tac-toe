@@ -5,7 +5,7 @@ This project demonstrates basic game logic, loops, condition checking, and array
 
 ---
 
-## 🎮 Features
+## Features
 
 * 2-player turn-based gameplay
 * Input validation (prevents invalid moves)
@@ -15,7 +15,7 @@ This project demonstrates basic game logic, loops, condition checking, and array
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 The game uses a 3x3 array to represent the board.
 Players take turns entering row and column positions.
@@ -27,7 +27,7 @@ After each move, the program checks for:
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Compile
 
@@ -49,7 +49,7 @@ tictactoe.exe
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 .
@@ -59,7 +59,7 @@ tictactoe.exe
 
 ---
 
-## 🎯 Future Improvements
+## Future Improvements
 
 * Add AI opponent (single-player mode)
 * Improve UI (grid formatting / colors)
@@ -67,7 +67,7 @@ tictactoe.exe
 
 ---
 
-## 🛠 Built With
+## Built With
 
 * C (C99 standard)
 * GCC Compiler
